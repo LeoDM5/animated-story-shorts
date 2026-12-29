@@ -48,7 +48,7 @@ Claude writes the script, waits for your voice recording, builds the scenes, sho
 ## Good to know
 
 - Tested on a Mac. The Windows and Linux commands are included but not tested yet.
-- A final render can take a while. It uses your whole processor, and it picks up where it stopped.
+- The final render is the slow part. In our test on a Mac with 8 of its 12 cores, the 9-second sample took 18 minutes at full size (about 4 seconds per frame). Work with proofs and drafts first. If a render stops, the same command picks up where it left off.
 - Word timing works out of the box in English. For more accuracy, install [whisper.cpp](https://github.com/ggml-org/whisper.cpp), which is free.
 - Claude can get facts wrong. Check your story before you post it.
 
