@@ -1,3 +1,5 @@
+<img src="docs/img/icon.png" alt="Animated Story Shorts icon" width="128">
+
 # Animated Story Shorts
 
 The free skill and prompts from my YouTube video on making animated shorts with Claude. No video generator, no credits.
