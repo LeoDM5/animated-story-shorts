@@ -25,12 +25,6 @@ Three true stories from the video, all drawn in code. Here are the characters yo
 - **With the prompts.** You follow the video step by step and build your own style from scratch.
 - **With the skill.** The look is ready: flat 2D characters in a 3D world. It comes with 37 characters, 20 expressions, sets, camera, captions, music and three full stories to study.
 
-**The three full stories inside the skill:** the marathon, Otis and the emu war.
-
-![Fred Lorz, the runner who came by car](docs/img/marathon.jpg)
-![Otis, the man who cut his own rope](docs/img/otis.jpg)
-![The war against the emus](docs/img/emus.jpg)
-
 ## Install the skill
 
 You need Claude with a paid plan, a C++ compiler and FFmpeg. The last two are free.
