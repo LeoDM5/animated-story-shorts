@@ -1,0 +1,10 @@
+{
+  "name": "animated-story-shorts",
+  "version": "1.0.0",
+  "description": "Absurd true stories as animated shorts: 2D characters in a 3D world, made in C++ on your own computer. English version of LABS's historias-em-codigo.",
+  "author": { "name": "leoreal.ai" },
+  "homepage": "https://github.com/LeoDM5/animated-story-shorts",
+  "repository": "https://github.com/LeoDM5/animated-story-shorts",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["video", "shorts", "animation", "cpp", "storytelling"]
+}

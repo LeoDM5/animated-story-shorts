@@ -1,0 +1,16 @@
+{
+  "name": "animated-story-shorts",
+  "owner": {
+    "name": "leoreal.ai"
+  },
+  "metadata": {
+    "description": "Animated story shorts with Claude: 2D characters in a 3D world, made with code"
+  },
+  "plugins": [
+    {
+      "name": "animated-story-shorts",
+      "source": "./",
+      "description": "Makes Shorts, Reels and TikToks from absurd true stories: script, voice timing, camera, characters, 3D sets, captions, music and render."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# engine language, for the GitHub bar
+*.hpp linguist-language=C++
+*.cpp linguist-language=C++
+docs/** linguist-documentation
+# right line endings on each system
+*.sh text eol=lf
+*.hpp text eol=lf
+*.cpp text eol=lf
+*.tsv text eol=lf
+*.bat text eol=crlf
+*.webp binary
+*.ttf binary

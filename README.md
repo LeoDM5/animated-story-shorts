@@ -1,0 +1,63 @@
+# Animated Story Shorts
+
+The free skill and prompts from my YouTube video on making animated shorts with Claude. No video generator, no credits.
+
+![Fred Lorz, the runner who came by car](docs/img/marathon.jpg)
+
+| What you want | Where |
+|---|---|
+| **The prompts from the video** | [PROMPTS.md](PROMPTS.md) |
+| **The skill** | [How to install it](#install-the-skill) |
+| **The story structure** | [STORY.md](skills/animated-story-shorts/references/STORY.md) |
+
+## Two ways to use this
+
+- **With the prompts.** You follow the video step by step and build your own style from scratch.
+- **With the skill.** The look is ready: flat 2D characters in a 3D world. It comes with 37 characters, 20 expressions, sets, camera, captions, music and three full stories to study, including the marathon short from the video.
+
+## Install the skill
+
+You need Claude with a paid plan, a C++ compiler and FFmpeg. The last two are free.
+
+**The easy way.** Open the Claude app, go to the Code tab, make an empty folder and paste this:
+
+```text
+Install the skill from this repository: https://github.com/LeoDM5/animated-story-shorts. Check if this computer has a C++ compiler and FFmpeg. If something is missing, tell me what and ask before installing it. Then make a proof image of the simple template and show it to me.
+```
+
+**With commands**, in Claude Code:
+
+```bash
+claude plugin marketplace add LeoDM5/animated-story-shorts
+```
+
+```bash
+claude plugin install animated-story-shorts@animated-story-shorts --scope user
+```
+
+Then close Claude and open it again.
+
+## Make your first short
+
+```text
+Use the animated-story-shorts skill. Find 10 absurd true stories, with a source for each. I'll pick one.
+```
+
+Claude writes the script, waits for your voice recording, builds the scenes, shows you proof images, and only then renders. If one scene looks bad, it redoes just that one.
+
+## Good to know
+
+- Tested on a Mac. The Windows and Linux commands are included but not tested yet.
+- A final render can take a while. It uses your whole processor, and it picks up where it stopped.
+- Word timing works out of the box in English. For more accuracy, install [whisper.cpp](https://github.com/ggml-org/whisper.cpp), which is free.
+- Claude can get facts wrong. Check your story before you post it.
+
+## Credit
+
+This is a modified version of [Histórias em código](https://github.com/paullabs/historias-em-codigo) by **[LABS](https://github.com/paullabs)**, who made the engine, the characters, the sets and the Otis and emu stories. Go watch [their video](https://www.youtube.com/watch?v=bcSQOIU7Jrk).
+
+What I changed: everything you read and type is in English, the voice timing understands English, and I added my marathon story, my prompts and the story structure. Inside the engine, the function names and code comments are still in Portuguese. [PARTS.md](skills/animated-story-shorts/references/PARTS.md) explains them.
+
+The style is inspired by story channels like [Ricks Clips](https://www.youtube.com/@RicksClips3000). None of their videos, frames, audio or characters are in here. Learn from the style, and tell your own stories.
+
+You can use this for your videos, including monetized ones. You can't sell it. See the [LICENSE](LICENSE).
