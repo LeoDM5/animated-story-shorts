@@ -3,6 +3,8 @@
 The free skill and prompts from my YouTube video on making animated shorts with Claude. No video generator, no credits.
 
 ![Fred Lorz, the runner who came by car](docs/img/marathon.jpg)
+![Otis, the man who cut his own rope](docs/img/otis.jpg)
+![The war against the emus](docs/img/emus.jpg)
 
 | What you want | Where |
 |---|---|
@@ -14,6 +16,10 @@ The free skill and prompts from my YouTube video on making animated shorts with 
 
 - **With the prompts.** You follow the video step by step and build your own style from scratch.
 - **With the skill.** The look is ready: flat 2D characters in a 3D world. It comes with 37 characters, 20 expressions, sets, camera, captions, music and three full stories to study, including the marathon short from the video.
+
+![The 37 characters](docs/img/cast.jpg)
+
+![The expressions](docs/img/expressions.jpg)
 
 ## Install the skill
 
