@@ -2,9 +2,15 @@
 
 The free skill and prompts from my YouTube video on making animated shorts with Claude. No video generator, no credits.
 
-![Fred Lorz, the runner who came by car](docs/img/marathon.jpg)
-![Otis, the man who cut his own rope](docs/img/otis.jpg)
-![The war against the emus](docs/img/emus.jpg)
+| <img src="docs/img/headless-chicken.jpg" alt="A farmer and his headless chicken" width="250"> | <img src="docs/img/eiffel-tower.jpg" alt="A con man selling the Eiffel Tower" width="250"> | <img src="docs/img/marathon-car.jpg" alt="A marathon runner riding in a car" width="250"> |
+|:---:|:---:|:---:|
+| **18 months, no head** | **Sold the Eiffel Tower** | **Won by riding in a car** |
+
+Three true stories from the video, all drawn in code. Here are the characters you get:
+
+![The 37 characters](docs/img/cast.jpg)
+
+![The 20 expressions](docs/img/expressions.jpg)
 
 | What you want | Where |
 |---|---|
@@ -15,11 +21,13 @@ The free skill and prompts from my YouTube video on making animated shorts with 
 ## Two ways to use this
 
 - **With the prompts.** You follow the video step by step and build your own style from scratch.
-- **With the skill.** The look is ready: flat 2D characters in a 3D world. It comes with 37 characters, 20 expressions, sets, camera, captions, music and three full stories to study, including the marathon short from the video.
+- **With the skill.** The look is ready: flat 2D characters in a 3D world. It comes with 37 characters, 20 expressions, sets, camera, captions, music and three full stories to study.
 
-![The 37 characters](docs/img/cast.jpg)
+**The three full stories inside the skill:** the marathon, Otis and the emu war.
 
-![The expressions](docs/img/expressions.jpg)
+![Fred Lorz, the runner who came by car](docs/img/marathon.jpg)
+![Otis, the man who cut his own rope](docs/img/otis.jpg)
+![The war against the emus](docs/img/emus.jpg)
 
 ## Install the skill
 
